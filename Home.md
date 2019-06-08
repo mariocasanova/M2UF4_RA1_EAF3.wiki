@@ -43,7 +43,7 @@ public class Habitatge {
 	private float saldo;
 	private int interes;
 
-        public Habitatge(String NCompte, String nomTitular, float saldo, float interes) {
+        public Habitatge(String NCompte, String nomTitular, float saldo, int interes) {
 		super();
 		this.NCompte= NCompte;
 		this.nomTitular = nomTitular;
@@ -88,7 +88,13 @@ public class Habitatge {
 	 * @param quantitatDiners
 	 */
 	public void ingres(float quantitatDiners) {
-		throw new UnsupportedOperationException();
+		if(quantitatDiners != 0){
+                    System.out.println("Diners ingresats correctament.");
+                    this.saldo = saldo+quantitatDiners;
+                }else{
+                    System.out.println("Diners ingresats sense diferència.");
+                    this.saldo = saldo;
+                }
 	}
 
 	/**
@@ -96,13 +102,99 @@ public class Habitatge {
 	 * @param quantiatDiners
 	 */
 	public void transferencia(float quantiatDiners) {
-		throw new UnsupportedOperationException();
+		if(quantiatDiners != 0){
+                    System.out.println("Diners transferits correctament.");
+                    this.saldo = saldo-quantiatDiners;
+                }else{
+                    System.out.println("Diners transferits sense diferència.");
+                    this.saldo = saldo;
+                }
 	}
 
 }
 
 ```
 
+```java
+
+public class Estalvi{
+
+	private String NCompte;
+	private String nomTitular;
+	private float saldo;
+	private int interes;
+
+        public Estalvi(String NCompte, String nomTitular, float saldo, int interes) {
+		super();
+		this.NCompte= NCompte;
+		this.nomTitular = nomTitular;
+		this.saldo = saldo;
+		this.interes = interes;
+	}
+
+	public String getNCompte() {
+		return this.NCompte;
+	}
+
+	public void setNCompte(String NCompte) {
+		this.NCompte = NCompte;
+	}
+
+	public String getNomTitular() {
+		return this.nomTitular;
+	}
+
+	public void setNomTitular(String nomTitular) {
+		this.nomTitular = nomTitular;
+	}
+
+	public float getSaldo() {
+		return this.saldo;
+	}
+
+	public void setSaldo(float saldo) {
+		this.saldo = saldo;
+	}
+
+	public int getInteres() {
+		return this.interes;
+	}
+
+	public void setInteres(int interes) {
+		this.interes = interes;
+	}
+
+	/**
+	 * 
+	 * @param quantitatDiners
+	 */
+	public void ingres(float quantitatDiners) {
+		if(quantitatDiners != 0){
+                    System.out.println("Diners ingresats correctament.");
+                    this.saldo = saldo+quantitatDiners;
+                }else{
+                    System.out.println("Diners ingresats sense diferència.");
+                    this.saldo = saldo;
+                }
+	}
+
+	/**
+	 * 
+	 * @param quantiatDiners
+	 */
+	public void transferencia(float quantiatDiners) {
+		if(quantiatDiners != 0){
+                    System.out.println("Diners transferits correctament.");
+                    this.saldo = saldo-quantiatDiners;
+                }else{
+                    System.out.println("Diners transferits sense diferència.");
+                    this.saldo = saldo;
+                }
+	}
+
+}
+
+```
 
 # **4 Tipus d’objecte**
 
