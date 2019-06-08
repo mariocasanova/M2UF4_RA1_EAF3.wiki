@@ -294,7 +294,7 @@ La informació que s’ha d’emmagatzemar és la següent:
 
 **CLIENT** (cli_num, cli_nom, carrer, ciutat, cod_pos, tel);
 
-**COMANDA ** (ord_num, cli_num, carr_ent, ciu_ent, codp_ent);
+**COMANDA** (ord_num, cli_num, carr_ent, ciu_ent, codp_ent);
 
 Feu les tasques següents:
 
@@ -361,8 +361,32 @@ taules.
 
 ```mysql
 
-insert into client values(1,'mario','santpere','balaguer',25600,666666666);
-insert into client values(2,'mariano','bellcaire','balaguer',25600,666666666);
-insert into client values(3,'marianiko','balaguer','balaguer',25600,666666666);
+INSERT INTO CLIENT VALUES(1,'mario','santpere','balaguer',25600,666666666);
+INSERT INTO CLIENT VALUES(2,'mariano','bellcaire','balaguer',25600,666666666);
+INSERT INTO CLIENT VALUES(3,'marianiko','balaguer','balaguer',25600,666666666);
 
 ```
+
+```mysql
+
+SELECT * FROM CLIENT;
+
+```
+
+![]()
+
+```mysql
+
+SELECT * FROM CLIENT WHERE client.cli_num = 1;
+
+```
+
+![]()
+
+```mysql
+
+SELECT * FROM CLIENT WHERE client.cli_nom LIKE 'marianiko';
+
+```
+
+![]()
