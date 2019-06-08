@@ -6,6 +6,11 @@ L’objectiu d’aquesta activitat és conèixer els conceptes i les idees bàsi
 Dades d’objectes relacionals.
 
 1. Quins són els conceptes principals de les BDOR?
+
+ - Encapsulació
+ - Herència
+ - Polimorfisme
+
 2. Quina és la idea bàsica de les BDOR?
 
 # **2 Model orientat a objectes**
