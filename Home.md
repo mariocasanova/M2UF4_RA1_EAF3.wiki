@@ -37,6 +37,17 @@ l’interès. També li comenta que podrà gestionar ingressos i fer transferèn
 
 _Podeu implementar-lo en llenguatge Java._
 
+**Diagrama de classes**
+
+![](https://github.com/mariocasanova/M2UF4_RA1_EAF3/blob/master/diagrama.png)
+
+**Classes generades**
+
+![](https://github.com/mariocasanova/M2UF4_RA1_EAF3/blob/master/clases.png)
+
+
+**Habitatge**
+
 ```java
 
 public class Habitatge {
@@ -117,6 +128,8 @@ public class Habitatge {
 }
 
 ```
+
+**Estalvi**
 
 ```java
 
@@ -254,6 +267,7 @@ SELECT * FROM TEAM;
 
 ```
 
+![](https://github.com/mariocasanova/M2UF4_RA1_EAF3/blob/master/team.png)
 
 ```mysql
 
@@ -261,6 +275,7 @@ SELECT * FROM TEAM WHERE jugador.equip LIKE 'Almata Club';
 
 ```
 
+![](https://github.com/mariocasanova/M2UF4_RA1_EAF3/blob/master/team2.png)
 
 ```mysql
 
@@ -268,6 +283,7 @@ SELECT * FROM TEAM WHERE jugador.nom LIKE 'mario';
 
 ```
 
+![](https://github.com/mariocasanova/M2UF4_RA1_EAF3/blob/master/team3.png)
 
 # **5 Taula d’objectes**
 
