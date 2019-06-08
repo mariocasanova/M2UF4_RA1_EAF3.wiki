@@ -373,7 +373,7 @@ SELECT * FROM CLIENT;
 
 ```
 
-![]()
+![](https://github.com/mariocasanova/M2UF4_RA1_EAF3/blob/master/client1.png)
 
 ```mysql
 
@@ -381,7 +381,7 @@ SELECT * FROM CLIENT WHERE client.cli_num = 1;
 
 ```
 
-![]()
+![](https://github.com/mariocasanova/M2UF4_RA1_EAF3/blob/master/client2.png)
 
 ```mysql
 
@@ -389,4 +389,4 @@ SELECT * FROM CLIENT WHERE client.cli_nom LIKE 'marianiko';
 
 ```
 
-![]()
+![](https://github.com/mariocasanova/M2UF4_RA1_EAF3/blob/master/client3.png)
