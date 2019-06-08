@@ -14,6 +14,9 @@ Dades d’objectes relacionals.
 2. Quina és la idea bàsica de les BDOR?
 
 
+El terme base de dades Objecte-relacional s'usa per descriure una base de dades que ha evolucionat des del model relacional
+Fins a una base de dades hıbrida, que conté dues tecnologıes: _relacional i d'Objectes._
+
 # **2 Model orientat a objectes**
 
 L’objectiu d’aquesta activitat és conèixer les característiques bàsiques dels models orientats
