@@ -256,8 +256,8 @@ CREATE OR REPLACE TABLE TEAM (
 
 ```mysql
 
-INSERT INTO TEAM VALUES(1,ROW('mario',1.71,72.30,2,'Almata Club'));
-INSERT INTO TEAM VALUES(1,ROW('mariano',1.71,72.30,14,'Almata Club'));
+INSERT INTO TEAM VALUES('mario',1.71,72.30,2,'Almata Club');
+INSERT INTO TEAM VALUES('mariano',1.71,72.30,14,'Almata Club');
 
 ```
 
@@ -293,19 +293,76 @@ incorporar aquests tipus a la creació de taules.
 La informació que s’ha d’emmagatzemar és la següent:
 
 **CLIENT** (cli_num, cli_nom, carrer, ciutat, cod_pos, tel);
+
 **COMANDA ** (ord_num, cli_num, carr_ent, ciu_ent, codp_ent);
 
 Feu les tasques següents:
 
 **1.** Creeu un tipus de dades compost per emmagatzemar les dades de l’adreça d’una comanda.
 
+
+```mysql
+
+CREATE TYPE COMANDA AS(
+	
+	ord_num INTEGER ,
+	cli_num INTEGER ,
+	carr_ent INTEGER ,
+	ciu_ent VARCHAR(50),
+	codp_ent INTEGER 
+	
+);
+
+```
+
 **2.** Creeu un tipus de dades compost per emmagatzemar les dades d’un client.
+
+```mysql
+
+CREATE TYPE CLIENT AS(
+
+	cli_num INTEGER ,
+	cli_nom VARCHAR(50),
+	carrer VARCHAR(50),
+	ciutat VARCHAR(50),
+	cod_pos INTEGER ,
+	tel INTEGER 
+	
+);
+
+```
 
 **3.** Creeu una taula clients que emmagatzemi objectes de tipus client i indiqueu que el camp
 número de client serà l’identificador (clau primària).
 
+```mysql
+
+CREATE TABLE CLIENTREGISTRAT(
+	nclient INTEGER PRIMARY KEY,
+	client CLIENT
+ );
+
+```
+
 **4.** Creeu una taula comandes. Utilitzeu el tipus adreça creat anteriorment i indiqueu que el
 camp número d’ordre serà l’identificador. Com es modificarà el codi si utilitzem OID?
 
+```mysql
+
+CREATE TABLE COMANDACLIENT(
+	cli_num SERIAL PRIMARY KEY,
+	comanda COMANDA
+ );
+
+```
+
 **5.** Mostreu diferents insercions a les diferents taules i mostrar com utilitzeu el diferents tipus i
 taules.
+
+```mysql
+
+insert into client values(1,'mario','santpere','balaguer',25600,666666666);
+insert into client values(2,'mariano','bellcaire','balaguer',25600,666666666);
+insert into client values(3,'marianiko','balaguer','balaguer',25600,666666666);
+
+```
