@@ -210,9 +210,9 @@ BASKET_PLAYER ( nom, alçada, pes, posicio, equip);
 
 **1.** Creeu un tipus de dades compost per emmagatzemar les dades d’un jugador.
 
-```plsql
+```java
 
-**CREATE ** OR REPLACE TYPE BASKET_PLAYER_ AS (
+CREATE OR REPLACE TYPE BASKET_PLAYER AS (
 
     nom VARCHAR(50),
     alcada INT,
@@ -224,9 +224,9 @@ BASKET_PLAYER ( nom, alçada, pes, posicio, equip);
 
 ```
 
-```plsql
+```mysql
 
-**CREATE ** OR REPLACE TYPE _BASKET_TRAINER_ AS (
+CREATE OR REPLACE TYPE BASKET_TRAINER AS (
 
     nom VARCHAR(50),
     alcada INT,
