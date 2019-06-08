@@ -224,19 +224,6 @@ CREATE OR REPLACE TYPE BASKET_PLAYER AS (
 
 ```
 
-```mysql
-
-CREATE OR REPLACE TYPE BASKET_TRAINER AS (
-
-    nom VARCHAR(50),
-    alcada INT,
-    pes INT,
-    posiciÓ INT,
-    equip VARCHAR(50)
-
-);
-
-```
 
 **2.** Creeu una taula TEAM que emmagatzemi objectes de tipus jugador.
 
@@ -245,8 +232,8 @@ CREATE OR REPLACE TYPE BASKET_TRAINER AS (
 **CREATE** OR REPLACE TABLE TEAM (
 
     codi_equip INTEGER PRIMARY KEY,
-    entrenador **BASKET_TRAINER**,
-    jugador **BASKET_PLAYER**
+    entrenador BASKET_TRAINER,
+    jugador BASKET_PLAYER
 
 );
 
@@ -260,6 +247,27 @@ INSERT INTO TEAM VALUES(1,ROW('mario',1.71,72.30,2,'Almata Club'));
 INSERT INTO TEAM VALUES(1,ROW('mariano',1.71,72.30,14,'Almata Club'));
 
 ```
+
+```mysql
+
+SELECT * FROM TEAM;
+
+```
+
+
+```mysql
+
+SELECT * FROM TEAM WHERE jugador.equip LIKE 'Almata Club';
+
+```
+
+
+```mysql
+
+SELECT * FROM TEAM WHERE jugador.nom LIKE 'mario';
+
+```
+
 
 # **5 Taula d’objectes**
 
