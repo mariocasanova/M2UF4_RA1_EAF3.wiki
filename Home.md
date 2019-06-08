@@ -207,8 +207,51 @@ dades.
 La informació que s’ha d’emmagatzemar és la següent:
 
 BASKET_PLAYER ( nom, alçada, pes, posicio, equip);
+
 **1.** Creeu un tipus de dades compost per emmagatzemar les dades d’un jugador.
+
+```plsql
+
+**CREATE ** OR REPLACE TYPE BASKET_PLAYER_ AS (
+
+    nom VARCHAR(50),
+    alcada INT,
+    pes INT,
+    posiciÓ INT,
+    equip VARCHAR(50)
+
+);
+
+```
+
+```plsql
+
+**CREATE ** OR REPLACE TYPE _BASKET_TRAINER_ AS (
+
+    nom VARCHAR(50),
+    alcada INT,
+    pes INT,
+    posiciÓ INT,
+    equip VARCHAR(50)
+
+);
+
+```
+
 **2.** Creeu una taula TEAM que emmagatzemi objectes de tipus jugador.
+
+```plsql
+
+**CREATE** OR REPLACE TABLE TEAM (
+
+    codi_equip INTEGER PRIMARY KEY,
+    entrenador **BASKET_TRAINER**,
+    jugador **BASKET_PLAYER**
+
+);
+
+```
+
 **3.** Mostreu diferents insercions a la taula i mostrar com utilitzeu el tipus i la taula.
 
 # **5 Taula d’objectes**
