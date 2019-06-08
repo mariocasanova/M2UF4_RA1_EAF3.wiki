@@ -210,7 +210,7 @@ BASKET_PLAYER ( nom, alçada, pes, posicio, equip);
 
 **1.** Creeu un tipus de dades compost per emmagatzemar les dades d’un jugador.
 
-```java
+```mysql
 
 CREATE OR REPLACE TYPE BASKET_PLAYER AS (
 
@@ -240,7 +240,7 @@ CREATE OR REPLACE TYPE BASKET_TRAINER AS (
 
 **2.** Creeu una taula TEAM que emmagatzemi objectes de tipus jugador.
 
-```plsql
+```mysql
 
 **CREATE** OR REPLACE TABLE TEAM (
 
@@ -253,6 +253,13 @@ CREATE OR REPLACE TYPE BASKET_TRAINER AS (
 ```
 
 **3.** Mostreu diferents insercions a la taula i mostrar com utilitzeu el tipus i la taula.
+
+```mysql
+
+INSERT INTO TEAM VALUES(1,ROW('mario',1.71,72.30,2,'Almata Club'));
+INSERT INTO TEAM VALUES(1,ROW('mariano',1.71,72.30,14,'Almata Club'));
+
+```
 
 # **5 Taula d’objectes**
 
