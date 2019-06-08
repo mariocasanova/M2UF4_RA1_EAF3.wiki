@@ -1,0 +1,65 @@
+Welcome to the M2UF4_RA1_EAF3 wiki!
+
+# **1 Bases de dades d’objectes relacionals**
+
+L’objectiu d’aquesta activitat és conèixer els conceptes i les idees bàsiques de les bases de
+Dades d’objectes relacionals.
+
+1. Quins són els conceptes principals de les BDOR?
+2. Quina és la idea bàsica de les BDOR?
+
+# **2 Model orientat a objectes**
+
+L’objectiu d’aquesta activitat és conèixer les característiques bàsiques dels models orientats
+a objectes.
+
+- Indiqueu quines diferències hi ha entre:
+1. Encapsulació i herència
+2. Polimorfisme i sobrecàrrega
+3 Model orientat a objectes II
+
+Identifiqueu els objectes, els tipus d’objecte, els atributs i els mètodes de la descripció
+següent:
+
+L’Arnau es dirigeix al banc per obrir un nou compte corrent. L’encarregat li explica que la
+informació que podrà consultar per Internet és el número de compte, el nom del titular, el saldo i
+l’interès. També li comenta que podrà gestionar ingressos i fer transferències. Finalment, obre dos comptes, un d’estalvi i un d’habitatge.
+
+_Podeu implementar-lo en llenguatge Java._
+
+# **4 Tipus d’objecte**
+
+L’objectiu d’aquesta activitat és conèixer la sintaxi i les clàusules per a la creació de tipus de
+dades.
+
+La informació que s’ha d’emmagatzemar és la següent:
+
+BASKET_PLAYER ( nom, alçada, pes, posicio, equip);
+**1.** Creeu un tipus de dades compost per emmagatzemar les dades d’un jugador.
+**2.** Creeu una taula TEAM que emmagatzemi objectes de tipus jugador.
+**3.** Mostreu diferents insercions a la taula i mostrar com utilitzeu el tipus i la taula.
+
+# **5 Taula d’objectes**
+
+L’objectiu d’aquesta activitat és conèixer la sintaxi i les clàusules per crear tipus de dades, i
+incorporar aquests tipus a la creació de taules.
+
+La informació que s’ha d’emmagatzemar és la següent:
+
+**CLIENT** (cli_num, cli_nom, carrer, ciutat, cod_pos, tel);
+**COMANDA ** (ord_num, cli_num, carr_ent, ciu_ent, codp_ent);
+
+Feu les tasques següents:
+
+**1.** Creeu un tipus de dades compost per emmagatzemar les dades de l’adreça d’una comanda.
+
+**2.** Creeu un tipus de dades compost per emmagatzemar les dades d’un client.
+
+**3.** Creeu una taula clients que emmagatzemi objectes de tipus client i indiqueu que el camp
+número de client serà l’identificador (clau primària).
+
+**4.** Creeu una taula comandes. Utilitzeu el tipus adreça creat anteriorment i indiqueu que el
+camp número d’ordre serà l’identificador. Com es modificarà el codi si utilitzem OID?
+
+**5.** Mostreu diferents insercions a les diferents taules i mostrar com utilitzeu el diferents tipus i
+taules.
