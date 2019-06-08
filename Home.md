@@ -13,6 +13,7 @@ Dades d’objectes relacionals.
 
 2. Quina és la idea bàsica de les BDOR?
 
+
 # **2 Model orientat a objectes**
 
 L’objectiu d’aquesta activitat és conèixer les característiques bàsiques dels models orientats
@@ -21,7 +22,8 @@ a objectes.
 - Indiqueu quines diferències hi ha entre:
 1. Encapsulació i herència
 2. Polimorfisme i sobrecàrrega
-3 Model orientat a objectes II
+
+# **3 Model orientat a objectes II**
 
 Identifiqueu els objectes, els tipus d’objecte, els atributs i els mètodes de la descripció
 següent:
@@ -31,6 +33,76 @@ informació que podrà consultar per Internet és el número de compte, el nom d
 l’interès. També li comenta que podrà gestionar ingressos i fer transferències. Finalment, obre dos comptes, un d’estalvi i un d’habitatge.
 
 _Podeu implementar-lo en llenguatge Java._
+
+```java
+
+public class Habitatge {
+
+	private String NCompte;
+	private String nomTitular;
+	private float saldo;
+	private int interes;
+
+        public Habitatge(String NCompte, String nomTitular, float saldo, float interes) {
+		super();
+		this.NCompte= NCompte;
+		this.nomTitular = nomTitular;
+		this.saldo = saldo;
+		this.interes = interes;
+	}
+
+	public String getNCompte() {
+		return this.NCompte;
+	}
+
+	public void setNCompte(String NCompte) {
+		this.NCompte = NCompte;
+	}
+
+	public String getNomTitular() {
+		return this.nomTitular;
+	}
+
+	public void setNomTitular(String nomTitular) {
+		this.nomTitular = nomTitular;
+	}
+
+	public float getSaldo() {
+		return this.saldo;
+	}
+
+	public void setSaldo(float saldo) {
+		this.saldo = saldo;
+	}
+
+	public int getInteres() {
+		return this.interes;
+	}
+
+	public void setInteres(int interes) {
+		this.interes = interes;
+	}
+
+	/**
+	 * 
+	 * @param quantitatDiners
+	 */
+	public void ingres(float quantitatDiners) {
+		throw new UnsupportedOperationException();
+	}
+
+	/**
+	 * 
+	 * @param quantiatDiners
+	 */
+	public void transferencia(float quantiatDiners) {
+		throw new UnsupportedOperationException();
+	}
+
+}
+
+```
+
 
 # **4 Tipus d’objecte**
 
